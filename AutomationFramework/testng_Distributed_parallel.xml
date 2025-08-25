@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Suite">
+  <test thread-count="2" parallel="tests" name="Test1">
+    <classes>
+      <class name="contactTest.ToCreateContactTest"/>
+      <class name="contactTest.ToCreateContactWithOrganizationTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="2" parallel="tests" name="Test2">
+    <classes>
+      <class name="organizationTest.ToCreateOrganizationWithIndustryDropdownTest"/>
+      <class name="organizationTest.ToCreateOrganisationTest"/>
+      <class name="organizationTest.ToCreateOrganizationWithIndustryandTypeDropdownTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
